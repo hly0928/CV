@@ -1,12 +1,11 @@
 ---
 name: 'Clementine Hu'
 headline: 'Technical Documentation · Knowledge Management'
-location: 'East Perth, WA, Australia'
+location: 'Chengdu, China'
 email: 'hulinyi928@gmail.com'
 linkedin: 'https://www.linkedin.com/in/hly0928'
 github: 'https://github.com/hly0928'
 site: 'https://cv.hly0928.com'
-workRights: 'Temporary Graduate visa (subclass 485) · Unrestricted Australian work rights'
 languages:
   - name: 'English'
     level: 'Fluent'
@@ -37,13 +36,13 @@ Early-career IT professional and multidisciplinary analyst with a Master of Info
 
 ## Experience
 
-### ICT Support Intern — WA Football
+### ICT Support Intern, WA Football
 
-*Sep 2026 – Present · Perth, WA*
+*Sep to Oct 2026 · Perth, WA, Australia*
 
-- Support WA Football's internal ICT function under the supervision of the IT Systems Specialist.
-- Maintain and troubleshoot staff iOS, iPadOS and macOS devices, diagnosing and resolving hardware, software, configuration and update issues.
-- Carry out device onboarding and offboarding in line with organisational process, preparing devices for new staff and recovering and resetting devices from departing staff.
+- Provided day-to-day support to staff as part of WA Football’s internal ICT team.
+- Maintained macOS, iOS and iPadOS devices and troubleshot hardware, software, configuration and system update issues.
+- Configured devices for new starters and recovered and reset equipment from departing staff, following internal procedures.
 
 ### Delivery Work — Uber Eats
 
@@ -55,9 +54,7 @@ Early-career IT professional and multidisciplinary analyst with a Master of Info
 
 ### ACS Professional Year Program in ICT — National Institute of Technology
 
-*2025-09 – present · Perth, WA*
-
-- Developing Australian workplace communication, professional ethics, cultural awareness, project delivery and ICT career-readiness skills through structured training and workplace preparation.
+*Sep 2025 to Oct 2026*
 
 ### Master of Information Technology — The University of Western Australia
 

@@ -598,8 +598,24 @@ code {
 
 .cv-actions {
   display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.4rem 1rem;
   margin-bottom: 1.25rem;
   justify-content: flex-end;
+}
+
+.cv-language-link {
+  padding-block: 0.45rem;
+}
+
+.cv-page:lang(zh-CN) {
+  font-family: 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif;
+  overflow-wrap: anywhere;
+}
+
+.cv-page:lang(zh-CN) :is(h1, h2, h3) {
+  font-family: 'Merriweather', 'Songti SC', SimSun, 'Noto Serif CJK SC', 'Noto Sans CJK SC', serif;
 }
 
 .cv-actions .button {

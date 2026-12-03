@@ -3,13 +3,14 @@ import type { CVFrontmatter } from '../types';
 
 interface Props {
   cv: CVFrontmatter;
+  chinese?: boolean;
 }
 
-const { cv } = Astro.props;
+const { cv, chinese = false } = Astro.props;
 ---
 
 <header class="cv-header">
-  <p class="eyebrow">Curriculum vitae</p>
+  <p class="eyebrow">{chinese ? '个人简历' : 'Curriculum vitae'}</p>
   <h1>{cv.name}</h1>
   <p class="cv-headline">{cv.headline}</p>
   <address>
@@ -17,10 +18,10 @@ const { cv } = Astro.props;
     <a href={`mailto:${cv.email}`}>{cv.email}</a>
     <a href={cv.linkedin}>LinkedIn</a>
     <a href={cv.github}>GitHub</a>
-    <a href={cv.site}>Portfolio</a>
+    <a href={cv.site}>{chinese ? '作品集' : 'Portfolio'}</a>
   </address>
   {cv.workRights && <p class="cv-rights">{cv.workRights}</p>}
-  <div class="cv-languages" aria-label="Languages">
+  <div class="cv-languages" aria-label={chinese ? '语言' : 'Languages'}>
     {
       cv.languages.map((language) => (
         <p>

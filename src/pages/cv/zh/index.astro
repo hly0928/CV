@@ -1,0 +1,12 @@
+---
+import CV, { frontmatter } from '../../../content/cv-zh.md';
+import CVPage from '../../../components/CVPage.astro';
+import type { CVFrontmatter } from '../../../types';
+
+export const prerender = true;
+const cv = frontmatter as CVFrontmatter;
+---
+
+<CVPage {cv} lang="zh-CN">
+  <CV />
+</CVPage>

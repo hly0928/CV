@@ -1,0 +1,44 @@
+---
+import type { CVFrontmatter } from '../types';
+import Base from '../layouts/Base.astro';
+import CVHeader from './CVHeader.astro';
+
+interface Props {
+  cv: CVFrontmatter;
+  lang?: 'en' | 'zh-CN';
+}
+
+const { cv, lang = 'en' } = Astro.props;
+const chinese = lang === 'zh-CN';
+const alternate = chinese
+  ? { href: '/cv/', lang: 'en', label: 'English CV' }
+  : { href: '/cv/zh/', lang: 'zh-CN', label: '中文简历' };
+---
+
+<Base
+  {lang}
+  title={chinese ? '中文简历' : 'CV'}
+  description={chinese ? '胡林翊的中文简历。' : 'Curriculum vitae for Clementine Hu.'}
+  wide
+>
+  <article class="cv-page">
+    <div class="cv-actions">
+      <a class="text-link cv-language-link" href={alternate.href} lang={alternate.lang} hreflang={alternate.lang}>
+        {alternate.label}
+      </a>
+      <button class="button" type="button" data-print-cv>
+        {chinese ? '打印 / 下载 PDF' : 'Print / Download PDF'}
+      </button>
+    </div>
+    <CVHeader {cv} {chinese} />
+    <div class="cv-body prose">
+      <slot />
+    </div>
+  </article>
+</Base>
+
+<script>
+  document.querySelector<HTMLButtonElement>('[data-print-cv]')?.addEventListener('click', () => {
+    window.print();
+  });
+</script>

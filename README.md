@@ -32,7 +32,7 @@ Node 22.12.0 or newer is required.
 
 ## Editing the CV
 
-`src/content/cv.md` is the CV's only factual source. Its frontmatter supplies the fixed header data and its Markdown body supplies every CV section. Do not duplicate or edit the CV body in an `.astro` page.
+Edit `src/content/cv.md` for the English CV at `/cv/` and `src/content/cv-zh.md` for the Chinese CV at `/cv/zh/`. Each file supplies the header data and body for its language. The homepage uses the English CV's location. Both CVs share the same page layout and print stylesheet. Do not duplicate either CV body in an `.astro` page.
 
 ## CV Markdown convention
 

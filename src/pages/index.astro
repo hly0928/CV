@@ -16,7 +16,7 @@ const work = (await getCollection('work', ({ data }) => import.meta.env.DEV || !
 
 <Base title={SITE_TITLE} description={SITE_DESCRIPTION} home>
   <section class="hero" aria-labelledby="hero-title">
-    <p class="eyebrow">Perth, Western Australia</p>
+    <p class="eyebrow">{cv.location}</p>
     <h1 id="hero-title">{cv.name}</h1>
     <p class="hero__headline">{cv.headline}</p>
     <p class="hero__intro">

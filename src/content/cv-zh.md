@@ -1,6 +1,6 @@
 ---
-name: '胡林翊 Clementine Hu'
-headline: '英文技术文档 · 知识库 · 流程文档 · 外企运营支持'
+name: '胡林翊'
+alternateName: 'Clementine Hu'
 location: '四川成都'
 email: 'hulinyi928@gmail.com'
 linkedin: 'https://www.linkedin.com/in/hly0928'

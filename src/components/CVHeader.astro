@@ -11,8 +11,16 @@ const { cv, chinese = false } = Astro.props;
 
 <header class="cv-header">
   <p class="eyebrow">{chinese ? '个人简历' : 'Curriculum vitae'}</p>
-  <h1>{cv.name}</h1>
-  <p class="cv-headline">{cv.headline}</p>
+  {
+    cv.alternateName ? (
+      <h1 class="cv-name">
+        <span>{cv.name}</span>{' '}<span lang="en">{cv.alternateName}</span>
+      </h1>
+    ) : (
+      <h1>{cv.name}</h1>
+    )
+  }
+  {cv.headline && <p class="cv-headline">{cv.headline}</p>}
   <address>
     <span>{cv.location}</span>
     <a href={`mailto:${cv.email}`}>{cv.email}</a>

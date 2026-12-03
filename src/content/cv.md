@@ -5,34 +5,24 @@ location: 'Chengdu, China'
 email: 'hulinyi928@gmail.com'
 linkedin: 'https://www.linkedin.com/in/hly0928'
 github: 'https://github.com/hly0928'
-site: 'https://cv.hly0928.com'
+site: 'https://cv.hly0928.com/work/'
 languages:
   - name: 'English'
     level: 'Fluent'
-    evidence: 'IELTS 8.5 (2022) · PTE Academic 90 (2025)'
-  - name: 'Chinese (Mandarin)'
+    evidence: 'IELTS 8.5 (Writing 8.0) · PTE Academic 90'
+  - name: 'Mandarin Chinese'
     level: 'Native'
 ---
 
 ## Summary
 
-Early-career IT professional and multidisciplinary analyst with a Master of Information Technology from The University of Western Australia and a background in Administrative Management. Combines technical documentation, full-stack development, testing, cloud deployment, data analysis and practical IT support with project delivery, policy research and stakeholder communication. Experienced in translating technical and procedural information into structured documentation, recommendations and user-facing guidance across Windows, macOS and Linux.
+I write English user guides, troubleshooting articles and project documentation. My background in information technology and administrative management helps me turn software behaviour and procedural rules into instructions people can follow. I maintain a Markdown- and Git-based portfolio and have published technical articles since 2018.
 
-## Skills
+## Selected Writing
 
-**Documentation and content systems** — Technical documentation, docs-as-code, Markdown, Git and GitHub workflows, information architecture, single-sourcing, style guide adherence, knowledge-base organisation, SOPs, troubleshooting guides, user-facing instructions, research and stakeholder communication.
-
-**IT support and systems** — Windows, macOS, iOS, iPadOS and Linux; hardware and software troubleshooting; installation, configuration and updates; device onboarding and offboarding; user support; account, permission and access-control fundamentals; PC assembly and laptop or desktop hardware diagnosis.
-
-**Programming and scripting** — Python, Java, SQL, R, Bash and JavaScript; object-oriented programming, data structures, debugging and reusable scripting.
-
-**Web, APIs and publishing** — Static site generators (Hugo and Astro), React, Node.js, Django, Flask, HTML, CSS, Tailwind CSS, REST APIs and JSON; responsive interfaces and CI-based publishing with GitHub Actions.
-
-**Databases and analytics** — SQLite, relational database design and SQL; foundational MySQL and PostgreSQL; data cleaning, exploratory analysis, statistical testing and visualisation with R, Python, SPSS, Jupyter Notebook and spreadsheets.
-
-**Testing and quality** — Pytest, Selenium, unit and browser testing, repeatable test environments, software requirements, verification, defect investigation and quality-assurance documentation.
-
-**Delivery and professional practice** — Docker, Railway, Linux command line, feature branches, pull requests, environment configuration and deployment monitoring; Agile/Scrum, project management, requirements elicitation, analytical problem-solving, service orientation, cross-cultural teamwork and networking fundamentals.
+- [Documentation for a High-Integrity Workflow Template](https://cv.hly0928.com/work/jobseek-template-docs/): Designed a documentation set that explains where to find authoritative information, when to stop for approval and how to recover from errors.
+- [Tracing a macOS Photos EXIF Date Failure](https://cv.hly0928.com/work/macos-photos-exif/): Used controlled tests to rule out faulty EXIF metadata, isolate the issue to user-level date settings and verify a reversible fix.
+- [Replacing the Default RDP Certificate on Windows Server](https://cv.hly0928.com/work/windows-rdp-certificate/): Documented how to issue a certificate, configure the server, establish client trust and verify the connection.
 
 ## Experience
 
@@ -44,89 +34,86 @@ Early-career IT professional and multidisciplinary analyst with a Master of Info
 - Maintained macOS, iOS and iPadOS devices and troubleshot hardware, software, configuration and system update issues.
 - Configured devices for new starters and recovered and reset equipment from departing staff, following internal procedures.
 
-### Delivery Work — Uber Eats
+### Delivery Work, Uber Eats
 
-*2025-11 – 2026-05 · Perth, WA*
+*Nov 2025 to May 2026 · Perth, WA, Australia*
 
-- Completed independent, time-sensitive delivery work using route navigation.
-
-## Education
-
-### ACS Professional Year Program in ICT — National Institute of Technology
-
-*Sep 2025 to Oct 2026*
-
-### Master of Information Technology — The University of Western Australia
-
-*2023-07 – 2025-07 · Perth, WA*
-
-- Completed the course in July 2025 with a WAM of 79.938 and a GPA of 6.375/7.0.
-- Achieved Higher Distinctions in Relational Database Management Systems, Computational Thinking with Python, Open Source Tools and Scripting, GIS Applications, Agile Web Development, Supply Chain Analytics, Introduction to Cybersecurity, Object-Oriented Programming and Internet of Things.
-- Further study covered software requirements and design, software testing and quality assurance, cloud computing, computational data analysis, project management and engineering practice.
-
-### Bachelor of Administrative Management — University of Electronic Science and Technology of China
-
-*2019-09 – 2023-06 · Chengdu, China*
-
-- Completed the degree with a weighted average of 88.27/100 and a GPA of 3.88/4.0; the undergraduate thesis received 88/100.
-- High-achievement study included database applications, public budget and finance management, statistics, social science research methods, public management, public policy, data mining, e-government and GIS.
-- Built a foundation in management, economics, public administration, policy analysis, organisational behaviour, administrative law, research design and academic writing.
+- Completed independent, time-sensitive deliveries using route navigation.
 
 ## Projects
 
-### UWA Study Planner · [GitHub](https://github.com/hly0928/CITS5206-Group-Project) · [Live demo](https://uwa-study-planner.hly0928.com)
+### JobSeek | Multi-Agent Application Workflow
 
-*2025 · The University of Western Australia*
+*Aug 2026 to present · Personal project · Python, Markdown, Git · [Case study](https://cv.hly0928.com/work/jobseek/)*
 
-- Contributed within a six-person Agile capstone team working with a UWA client and academic facilitator on a web application for postgraduate study planning.
-- Helped deliver default plans based on handbook rules, prerequisite and semester validation, drag-and-drop editing, elective customisation, feedback and save/load workflows.
-- Configured and troubleshot Python and Node development environments and React-to-Django API communication across local environments.
-- Collaborated through feature branches, pull requests and shared documentation, and supported integration, defect resolution, testing, and user and developer documentation.
+- Designed a file-based workflow with a coordinator and four specialist roles, human approval checkpoints and explicit rules for stopping when source information conflicts.
+- Built Python checks for duplicate listings and file integrity, and ensured that execution used the exact materials approved. Wrote 79 automated tests covering normal and failure cases.
+- In the August 2026 project snapshot, the workflow processed 13 batches, reviewed 539 listings and archived materials for 30 submitted applications. Produced a public template without personal application data, with English setup and operating guides.
 
-### Job Application Tracker · [GitHub](https://github.com/hly0928/CITS5505-Group-Project)
+### Docs-as-Code Portfolio
 
-*2025 · The University of Western Australia*
+*Aug 2026 to present · Personal project · Astro, Markdown, Git · [Source](https://github.com/hly0928/CV)*
 
-- Built a responsive Flask and SQLite web application within a four-person team to record company, role, salary range, application status, dates and notes, with account-based access and selective sharing.
-- Presented application progress through interactive tables and visual summaries.
-- Configured SQLite test data and repeatable local and deployed environments, validated core workflows with Pytest and Selenium, and documented launch and testing procedures.
+- Built and maintain a portfolio that separates Markdown content from web and print layouts. Defined a consistent structure and metadata for case studies.
+- Published six English case studies on documentation design, workflow automation, troubleshooting and system configuration.
 
-### Personal Technical Documentation · [Blog](https://blog.hly0928.com) · [Archive](https://archive.blog.hly0928.com)
+### UWA Study Planner
 
-*2018 – present*
+*2025 · Six-person master's capstone team · React, Django, REST APIs · [Source](https://github.com/hly0928/CITS5206-Group-Project) · [Demo](https://uwa-study-planner.hly0928.com)*
 
-- Build and maintain an Astro website hosted on Railway and preserve an earlier Hugo-based archive using Git-backed content and configuration workflows.
-- Publish practical articles and step-by-step documentation covering Windows troubleshooting, PC and BIOS configuration, hardware setup, device workflows and consumer technology.
-- Maintain site structure, content updates, deployment configuration and archival continuity.
+- Worked with a university client to turn programme requirements, prerequisites and teaching periods into planning and validation rules.
+- Handled front-end and back-end integration, environment configuration and cloud deployment. Maintained the README and course-rule documentation. Achieved a Distinction in the capstone unit.
 
-### Containerised Networking Service · [GitHub](https://github.com/hly0928/Docker-UnblockNeteaseMusic-ss)
+### Job Application Tracker
 
-*2020 – present*
+*2025 · Four-person course project · Flask, SQLite, Pytest, Selenium · [Source](https://github.com/hly0928/CITS5505-Group-Project)*
 
-- Created and maintain a lightweight Docker image combining several network services, with ports, encryption, obfuscation, failover and source-selection settings exposed through environment variables.
-- Document quick-start and advanced configuration, maintain build dependencies and architecture selection, and apply iterative fixes.
+- Developed features for recording and selectively sharing applications. Wrote automated tests and maintained the English setup and testing instructions.
 
-### Network Configuration and Automation Repository · [GitHub](https://github.com/hly0928/Proxy-profiles)
+### Personal Technical Blog
 
-*2019 – present*
+*2018 to present · [Blog](https://blog.hly0928.com) · [Archive](https://archive.blog.hly0928.com)*
 
-- Maintain a public collection of cross-client network rules, DNS-over-HTTPS modules and configuration scripts as services change.
-- Use version control and issue-driven maintenance to diagnose application-specific connectivity problems, refactor shared rules and publish reusable updates.
+- Maintain a Git-backed technical blog and publish reproducible guides on device configuration, networking and software troubleshooting.
+
+## Education & Training
+
+### Master of Information Technology, The University of Western Australia
+
+*Jul 2023 to Jul 2025 · Perth, WA, Australia*
+
+- WAM 79.9/100; GPA 6.375/7.0. Recipient of the UWA Global Excellence Scholarship.
+- Selected coursework: Relational Database Management Systems (92), Computational Thinking with Python (91), Open Source Tools and Scripting (90), Agile Web Development (85) and Introduction to Cybersecurity (84).
+
+### Bachelor of Administrative Management, University of Electronic Science and Technology of China
+
+*Sep 2019 to Jun 2023 · Chengdu, China*
+
+- Weighted average 88.27/100; GPA 3.88/4.0. Received a scholarship from the School of Public Administration.
+- Selected coursework: Database Applications (94), Social Science Research Methods (92), Public Policy (90) and E-government (89).
+
+### ACS Professional Year Program in ICT, National Institute of Technology
+
+*Sep 2025 to Oct 2026*
+
+## Skills
+
+- **Documentation and publishing:** Markdown, docs-as-code, Git/GitHub, information architecture, single-sourcing, style guides, knowledge base organisation, SOPs, user guides and troubleshooting documentation.
+- **Programming, web and APIs:** Python, Java, SQL, R, Bash and JavaScript; React, Node.js, Django, Flask, Astro, Hugo, HTML/CSS, Tailwind CSS, REST APIs and JSON.
+- **Data and testing:** SQLite and relational database design; foundational MySQL and PostgreSQL; R, SPSS and Jupyter for analysis; Pytest and Selenium for unit and browser testing, with repeatable test environments.
+- **IT support and deployment:** Windows, macOS, Linux, iOS and iPadOS; hardware and software troubleshooting, device setup and recovery; Docker, Railway, CI/CD, GitHub Actions and networking fundamentals (TCP/IP, DNS and DHCP).
+- **Workflow and collaboration:** Codex and Claude Code; multi-agent workflow design, human approval and fact-checking; Agile/Scrum, requirements gathering, Microsoft 365 and Notion.
 
 ## Research
 
-### Bachelor Thesis — Digital Social Inclusion Among Rural Older Adults
+### Bachelor’s Thesis | Digital Social Inclusion Among Rural Older Adults
 
-*2022 – 2023 · Chengdu, China*
+*2022 to 2023 · Independent study · 88/100*
 
-- Designed and independently completed an empirical mixed-methods study of digital inclusion among older residents in Shahe Village, Pidu District, Chengdu.
-- Developed and piloted a structured questionnaire, distributed 125 surveys, recovered 121 and prepared 117 valid responses, supplemented by interviews and field observations.
-- Tested five scales for reliability and validity in SPSS, then used factor analysis to refine a 47-item measure to 32 indicators across four factors.
-- Applied descriptive statistics, weighted factor scores and Pearson correlation analysis to assess access, use and knowledge gaps.
-- Combined quantitative findings with coded interview evidence to create four user-persona groups and structured recommendations.
+- Designed a mixed-methods study using 117 valid survey responses and interviews. Used factor analysis in SPSS to refine 47 survey items to 32 indicators, then developed four user profiles and recommendations.
 
 ## Additional Information
 
-**Interests** — Photography, long-form writing, consumer technology, digital accessibility and continuous technical learning.
+**Interests:** Photography, long-form writing, consumer technology, digital accessibility and continuous technical learning.
 
-**References** — Available upon request.
+**References:** Available upon request.

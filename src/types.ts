@@ -6,7 +6,8 @@ export interface CVLanguage {
 
 export interface CVFrontmatter {
   name: string;
-  headline: string;
+  alternateName?: string;
+  headline?: string;
   location: string;
   email: string;
   linkedin: string;

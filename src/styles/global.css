@@ -636,6 +636,13 @@ code {
   font-size: clamp(2.1rem, 5vw, 3rem);
 }
 
+.cv-name {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.05em 0.36em;
+}
+
 .cv-headline {
   color: rgb(var(--black));
   font-size: 1.05rem;
@@ -869,6 +876,26 @@ code {
   .cv-body ul,
   .cv-body li {
     break-inside: avoid;
+  }
+
+  .cv-page:lang(en) .cv-body {
+    line-height: 1.30;
+  }
+
+  .cv-page:lang(en) .cv-body h2 {
+    margin-top: 8pt;
+  }
+
+  .cv-page:lang(en) .cv-body h3 {
+    margin-top: 6pt;
+  }
+
+  .cv-page:lang(en) .cv-body :is(p, ul) {
+    margin-top: 3pt;
+  }
+
+  .cv-page:lang(en) .cv-body h3 + p {
+    margin-top: 1pt;
   }
 
   .cv-body a[href^='http']::after,

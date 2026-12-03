@@ -879,7 +879,8 @@ code {
   }
 
   .cv-page:lang(en) .cv-body {
-    line-height: 1.30;
+    font-size: 9.15pt;
+    line-height: 1.29;
   }
 
   .cv-page:lang(en) .cv-body h2 {

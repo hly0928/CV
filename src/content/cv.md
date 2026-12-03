@@ -78,6 +78,13 @@ I write English user guides, troubleshooting articles and project documentation.
 
 ## Education & Training
 
+### ACS Professional Year Program in ICT
+
+*Sep 2025 to Oct 2026 · National Institute of Technology (NIT), Australia*
+
+- Undertook training in Australian workplace communication, professional ethics, cross-cultural collaboration and ICT project management.
+- Took the ACS Professional Environments online course and chaired an online group discussion.
+
 ### Master of Information Technology, The University of Western Australia
 
 *Jul 2023 to Jul 2025 · Perth, WA, Australia*
@@ -91,10 +98,6 @@ I write English user guides, troubleshooting articles and project documentation.
 
 - Weighted average 88.27/100; GPA 3.88/4.0. Received a scholarship from the School of Public Administration.
 - Selected coursework: Database Applications (94), Social Science Research Methods (92), Public Policy (90) and E-government (89).
-
-### ACS Professional Year Program in ICT, National Institute of Technology
-
-*Sep 2025 to Oct 2026*
 
 ## Skills
 
